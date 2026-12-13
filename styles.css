@@ -36,3 +36,32 @@ button {
     text-align: left;
 }
 
+button:hover:not(:disabled) {
+    border-color: #a12b
+}
+
+button:disabled {
+    cursor: default;
+}
+
+.right {
+    background: #f1f1f1;
+}
+
+.wrong {
+    background:#71a2;
+    border-color: #ff4d;
+}
+
+#next,
+#restart {
+    background: #ff4d ;
+    border-color: #ff4d ;
+    color: #111;
+    font-weight: bold;
+    text-align: center;
+}
+
+.hidden {
+    display: none;
+}
