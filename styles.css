@@ -1,0 +1,38 @@
+body {
+    margin: 0;
+    background: #222;
+    color: #f12111f2
+    font-family: Arial, sans-sherif, Helvetica;
+}
+
+.quiz {
+    max-width: 600px;
+    margin: 0 auto;
+    padding: 24px 16px 48px;
+}
+
+a {
+    color: #ffaa
+}
+
+#progress {
+    color: #e12e;
+}
+
+#answers {
+    display: grid;
+    gap: 20 px;
+    margin: 16px 0;
+}
+
+button {
+    font-size: 1rem;
+    padding:12px 16px;
+    border-radius: 8px;
+    border: 2px solid #e12e
+    background: #1c1c1c;
+    color: #12fe;
+    cursor: pointer;
+    text-align: left;
+}
+
