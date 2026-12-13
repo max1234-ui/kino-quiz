@@ -65,3 +65,23 @@ button:disabled {
 .hidden {
     display: none;
 }
+
+img {
+    max-width: 100%;
+    height:auto;
+    border-radius: 12px;
+}
+
+nav ul {
+    list-style: none;
+    padding: 0;
+}
+
+nav a {
+    display: inline-block;
+    padding:12px 20px;
+    border: 2px solid #e12e;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+}
