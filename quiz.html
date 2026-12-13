@@ -84,6 +84,7 @@
                 button.textContent = text;
                 button.className = "answer";
                 button.addEventListener("click", function () {
+                    chooseAnswer(index);
                 });
                 answersEl.appendChild(button);
             });
