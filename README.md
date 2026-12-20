@@ -1,6 +1,7 @@
 # Kino quiz
 
 Here is my kino Group / viktor tsoi quiz 
+<img width="813" height="449" alt="Screenshot 2026-12-13 203349" src="https://github.com/user-attachments/assets/95f7bca3-b820-47ce-8496-08cdd34951ec" />
 
 it has 5 questions into variating categories.
 i plan on adding a 2nd level to it.
