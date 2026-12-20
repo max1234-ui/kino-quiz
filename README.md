@@ -6,6 +6,9 @@ Here is my kino Group / viktor tsoi quiz
 it has 5 questions into variating categories.
 i plan on adding a 2nd level to it.
 
+
+why i made it :
+love the band so much and just wanted to make a website related to them
 to test the quiz head to https://max1234-ui.github.io/kino-quiz/
 
 coded in html and css with some help of claude and hosted at https://max1234-ui.github.io/kino-quiz/
